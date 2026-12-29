@@ -1,0 +1,8 @@
+id,name,email,company,stage,touches,last_contact
+L1,Amara Okafor,amara@example.com,Northwind Ltd,new,0,
+L2,Tom Reyes,tom@example.com,Blue Harbor,contacted,1,2026-12-20
+L3,Priya Shah,priya@example.com,Lumen Labs,contacted,3,2026-11-01
+L4,Chen Wei,,Orbit Co,new,0,
+L5,Sam Ito,sam@example.com,Kite Studio,won,2,2026-12-01
+L6,Amara Okafor,AMARA@example.com,Northwind Ltd,new,0,
+L7,Lee Park,lee@example.com,Atlas Foods,contacted,1,2026-12-27
